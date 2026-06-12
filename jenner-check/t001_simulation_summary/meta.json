@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_simulation_summary",
+  "source_file": "SIMDATA_LGM.sas",
+  "source_blob_sha": "a45a47c1fc1557ad06d4f56a8203a52406f8d5a5",
+  "source_commit": "bb4fe826ca32fb739d65a775ee17cae291b70d17",
+  "tier": "real_data",
+  "notes": "Simulation data generation section of SIMDATA_LGM.sas. Uses inline random effects (substituted for PROC SIMNORMAL to avoid CORR/COV type warning). rand(\"bern\") substituted with rand(\"bernoulli\") \u2014 known Jenner bug (test 403088). endtime reduced to 10 for obs=100 limit. Exercises DATA step simulation loop, PROC MEANS, PROC PRINT."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T11:30:00Z",
+  "_captured_run_id": "r_019ebb8f623e7af1aba5827acf884844",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote RE (20 rows, 4 columns).",
+    "NOTE: Wrote simdata (100 rows, 20 columns).",
+    "NOTE: Wrote summary (10 rows, 20 columns).",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

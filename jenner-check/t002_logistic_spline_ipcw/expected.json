@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T11:45:00Z",
+  "_captured_run_id": "r_019ebb94492e73b3a802a611da411a7a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote simdata (50 rows, 10 columns).",
+    "NOTE: Wrote long2 (50 rows, 14 columns).",
+    "NOTE: Wrote censor",
+    "NOTE: PROC LOGISTIC data=censor"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

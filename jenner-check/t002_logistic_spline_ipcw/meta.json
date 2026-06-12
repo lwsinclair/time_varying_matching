@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_logistic_spline_ipcw",
+  "source_file": "SIMDATA_LGM.sas",
+  "source_blob_sha": "a45a47c1fc1557ad06d4f56a8203a52406f8d5a5",
+  "source_commit": "bb4fe826ca32fb739d65a775ee17cae291b70d17",
+  "tier": "real_data",
+  "notes": "IPCW weight modeling section (Section 5.2.1) from SIMDATA_LGM.sas. Uses PROC IMPORT + DATA step preprocessing + PROC LOGISTIC with EFFECT (natural cubic spline) statement. Mock data in input/simdata.csv derived from simulation parameters. Complete separation warning expected (sparse truncated data)."
+}

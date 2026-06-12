@@ -1,0 +1,76 @@
+                                     
+---------------------------  --------
+Number of Observations Read        50
+Number of Observations Used        50
+
+            Response Profile            
+      Probability modeled is C='0'      
+
+Ordered Value  C         Total Frequency
+-------------  --------  ---------------
+            1  0                      50
+            2  1                       0
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+X_j              3  1 2 3   
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                       
+-------------------------------------------------------------------------------------------------------
+WARNING: There is a complete separation of data points. The maximum likelihood estimate does not exist.
+
+The LOGISTIC Procedure
+Response Variable: C
+
+Criterion     Value
+---------  --------
+AIC          91.315
+-2 Log L     69.315
+SC          112.347
+
+                 Analysis of Maximum Likelihood Estimates                  
+
+Parameter             Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+--------------------  --------  --------------  ---------------  ----------
+Intercept               0.0000               .                .      1.0000
+X_j                     0.0000               .                .      1.0000
+X_j                     0.0000               .                .      1.0000
+cr(time, df=4)[0]       0.0000               .                .      1.0000
+cr(time, df=4)[1]       0.0000               .                .      1.0000
+cr(time, df=4)[2]       0.0000               .                .      1.0000
+cr(time, df=4)[3]       0.0000               .                .      1.0000
+cr(log_p_j, df=4)[0]    0.0000               .                .      1.0000
+cr(log_p_j, df=4)[1]    0.0000               .                .      1.0000
+cr(log_p_j, df=4)[2]    0.0000               .                .      1.0000
+cr(log_p_j, df=4)[3]    0.0000               .                .      1.0000
+
+                           Odds Ratio Estimates                           
+
+Effect                Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------------------  --------------  -----------------  -----------------
+X_j                            1.000                  .                  .
+X_j                            1.000                  .                  .
+cr(time, df=4)[0]              1.000                  .                  .
+cr(time, df=4)[1]              1.000                  .                  .
+cr(time, df=4)[2]              1.000                  .                  .
+cr(time, df=4)[3]              1.000                  .                  .
+cr(log_p_j, df=4)[0]           1.000                  .                  .
+cr(log_p_j, df=4)[1]           1.000                  .                  .
+cr(log_p_j, df=4)[2]           1.000                  .                  .
+cr(log_p_j, df=4)[3]           1.000                  .                  .
+
+                                        Summary of IPCW Numerator Probabilities                                         
+
+                                                  The MEANS Procedure
+
+ Variable                        Mean     Minimum     Maximum
+ ------------------------------------------------------------
+ Predicted Probability         0.5000      0.5000      0.5000
+ ------------------------------------------------------------
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_seq_strat_prep",
+  "source_file": "SIMDATA_LGM.sas",
+  "source_blob_sha": "a45a47c1fc1557ad06d4f56a8203a52406f8d5a5",
+  "source_commit": "bb4fe826ca32fb739d65a775ee17cae291b70d17",
+  "tier": "real_data",
+  "notes": "Sequential stratification data preparation (Section 5.2.2) from SIMDATA_LGM.sas. Uses PROC IMPORT, DATA step with CATS() and BY-group logic, PROC SORT, data step merge, PROC PRINT, PROC SQL. Mock data in input/simdata.csv. Demonstrates the strata construction for matched analysis."
+}
